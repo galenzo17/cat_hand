@@ -1,0 +1,19 @@
+{
+  "name": "cat-hand-game",
+  "version": "1.0.0",
+  "description": "A simple WebAssembly cat paw game for Netlify",
+  "scripts": {
+    "asbuild:debug": "asc assembly/index.ts --target debug",
+    "asbuild:release": "asc assembly/index.ts --target release",
+    "asbuild": "npm run asbuild:release",
+    "build": "npm run asbuild && cp build/release.wasm public/game.wasm",
+    "start": "npx serve public",
+    "test": "echo \"No tests yet\""
+  },
+  "devDependencies": {
+    "assemblyscript": "^0.27.29",
+    "serve": "^14.2.1"
+  },
+  "keywords": ["webassembly", "wasm", "cat", "game"],
+  "license": "MIT"
+}
